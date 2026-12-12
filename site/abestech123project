@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AbeTech123 | Coding • Computers • Phones • Digital Technology</title>
-<meta name="description" content="AbeTech123: learn coding, explore computers and phones, build digital projects, and discover practical technology solutions.">
+<title>abestech123project | Coding • Computers • Phones • Digital Technology</title>
+<meta name="description" content="abestech123project: learn coding, explore computers and phones, build digital projects, and discover practical technology solutions.">
 <style>
 :root{
   --bg:#0b0f1a; --bg2:#111827; --card:#151c2e; --line:#243049;
@@ -179,7 +179,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
   <div class="container hero-grid">
     <div>
       <span class="tag">Coding • Computers • Phones • Digital Technology</span>
-      <h1 class="grad">AbeTech123</h1>
+      <h1 class="grad">abestech123project</h1>
       <h2 class="sub">Building Skills. Solving Technology Problems. Creating the Future.</h2>
       <p>Learn coding, explore computers and phones, build digital projects, and discover practical technology solutions.</p>
       <div class="cta">
@@ -198,9 +198,9 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
 <section class="alt" id="about">
   <div class="container about">
     <div class="reveal">
-      <span class="eyebrow">About AbeTech123</span>
+      <span class="eyebrow">About abestech123project</span>
       <h2>Technology that is <span class="grad">practical</span> and within reach</h2>
-      <p>AbeTech123 is a technology brand focused on teaching real skills and fixing real problems. From your first line of code to repairing a laptop or phone, we keep things hands-on and easy to follow.</p>
+      <p>abestech123project is a technology brand focused on teaching real skills and fixing real problems. From your first line of code to repairing a laptop or phone, we keep things hands-on and easy to follow.</p>
       <p>We bring together education, repair, and building so that learners and customers get solutions that work in everyday life.</p>
     </div>
     <div class="stats reveal">
