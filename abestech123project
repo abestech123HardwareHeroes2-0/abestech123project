@@ -1,5 +1,5 @@
 const abetech = {
-  name: "AbeTech123",
+  name: "abestech123project",
   teaches: ["HTML", "CSS", "JS", "Python"],
   fixes:   ["Computers", "Phones"],
   builds:  "the future"
